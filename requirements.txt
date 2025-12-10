@@ -1,0 +1,15 @@
+openai
+pypdf
+fastapi
+uvicorn[standard]
+accelerate
+langchain
+langchain_chroma
+langchain_community
+langchain_core
+langchain_openai
+langchain_text_splitters
+python-dotenv
+torch
+tiktoken
+chromadb
