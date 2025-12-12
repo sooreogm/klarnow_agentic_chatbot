@@ -44,7 +44,7 @@ class RAGPipeline:
         )
 
         prompt_s = SystemMessagePromptTemplate.from_template(
-            "You will receive a question from a student taking the Intro to AI Course. Answer ONLY using the provided context."
+            "You will receive a question from a customers making enquiries about Klarnow. Answer ONLY using the provided context."
         )
 
         prompt_h = HumanMessagePromptTemplate.from_template(
